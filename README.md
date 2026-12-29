@@ -4,33 +4,28 @@
 
 Curated & Presented by **Shubham Kumar Singh**, Assistant Professor, Department of Science & Humanities, S-VYASA Deemed to be University.
 
-An open-source, audio-visual digital library uniting **11 classical Indian Darśana collections (3,563 sūtras, kārikās & ślokas)**—covering all six Āstika schools (*Ṣaḍ-Darśana*: Sāṅkhya, Yoga, Nyāya, Vaiśeṣika, Pūrva Mīmāṃsā, Vedānta) alongside Advaita Vedānta, Nyāya-Vaiśeṣika, Kashmir Śaivism, and Bhakti Darśana—in the Vedic Granthalaya format with direct sūtra/verse jump, synthesized Sacred Tanpura drone, live waveform canvas, Web Speech recitation, 9 Indian scripts, 32-language Crux & live translation, and a JSON Playground.
+An open-source, audio-visual digital library uniting **8 classical Indian Darśana collections (3,536 sūtras, kārikās & passages)**—Bauddha, Charvak, Jain, Mimansa, Nyaya, Sankhya, Vedant, and Vaisheshika Darshan—in the Vedic Granthalaya format with direct sūtra/verse jump, synthesized Sacred Tanpura drone, live waveform canvas, Web Speech recitation, 9 Indian scripts, 32-language Crux & live translation, and a JSON Playground.
 
-## Collections Included (3,563 Records)
+## Collections Included (3,536 Records)
 
 | Collection | Sanskrit | Sections | Records | JSON Dataset |
 | :--- | :--- | ---: | ---: | :--- |
-| **Sāṅkhya-Kārikā** | साङ्ख्यकारिका | 5 | 72 | `data/sankhya_karika.json` |
-| **Yoga-Sūtra** | योगसूत्रम् | 4 | 195 | `data/yoga_sutras.json` |
-| **Nyāya-Sūtra** | न्यायसूत्रम् | 5 | 528 | `data/nyaya_sutra.json` |
-| **Vaiśeṣika-Sūtra** | वैशेषिकसूत्रम् | 7 | 315 | `data/vaisesika_sutra.json` |
-| **Mīmāṃsā-Sūtra** | मीमांसासूत्रम् | 7 | 1,134 | `data/mimamsa_sutra.json` |
-| **Brahma-Sūtra** | ब्रह्मसूत्रम् | 16 | 545 | `data/brahma_sutra.json` |
-| **Māṇḍūkya-Kārikā** | माण्डूक्यकारिका | 5 | 227 | `data/mandukya_karika.json` |
-| **Vivekacūḍāmaṇi** | विवेकचूडामणिः | 1 | 306 | `data/vivekacudamani.json` |
-| **Tarkasaṅgraha** | तर्कसङ्ग्रहः | 1 | 79 | `data/tarkasamgraha.json` |
-| **Śiva-Sūtra** | शिवसूत्रम् | 3 | 78 | `data/shiva_sutra.json` |
-| **Nārada Bhakti-Sūtra** | नारदभक्तिसूत्रम् | 5 | 84 | `data/narada_bhakti_sutra.json` |
+| **Bauddha Darshan** | बौद्धदर्शनम् | 27 | 448 | `data/bauddha_darshan.json` |
+| **Charvak Darshan** | चार्वाकदर्शनम् | 1 | 87 | `data/charvak_darshan.json` |
+| **Jain Darshan** | जैनदर्शनम् | 10 | 407 | `data/jain_darshan.json` |
+| **Mimansa Darshan** | मीमांसादर्शनम् | 7 | 1,134 | `data/mimansa_darshan.json` |
+| **Nyaya Darshan** | न्यायदर्शनम् | 5 | 528 | `data/nyaya_darshan.json` |
+| **Sankhya Darshan** | साङ्ख्यदर्शनम् | 5 | 72 | `data/sankhya_darshan.json` |
+| **Vedant Darshan** | वेदान्तदर्शनम् | 16 | 545 | `data/vedant_darshan.json` |
+| **Vaisheshika Darshan** | वैशेषिकदर्शनम् | 7 | 315 | `data/vaisheshika_darshan.json` |
 
-## Features
+## Primary Texts
 
-- **Direct Sūtra & Verse Jump** (`e.g. 1.1, 1.1.1, 2.29`) across all 11 collections
-- **9 Indian Scripts + IAST** instant transliteration switcher
-- **32-Language Crux & Live Translation** selector
-- **Sacred Tanpura Studio** (Web Audio API synthesis + live waveform canvas + recitation pace controls)
-- **Full-Text Search, Bookmarks & JSON Playground** for researchers, students, and developers
-- **Warm Parchment / Deep Forest Dark Mode** responsive reading experience
-
-## Sources
-
-Primary Sanskrit texts sourced from **GRETIL** (Göttingen Register of Electronic Texts in Indian Languages) and verified classical editions.
+1. **Bauddha Darshan** — Ācārya Nāgārjuna's *Mūlamadhyamakakārikā* (27 Prakaraṇas, GRETIL)
+2. **Charvak Darshan** — Mādhavācārya's *Sarvadarśanasaṅgraha* (Ch. 1: *Cārvāka-darśana*)
+3. **Jain Darshan** — Ācārya Umāsvāti's *Tattvārthasūtra* (10 Adhyāyas)
+4. **Mimansa Darshan** — Maharṣi Jaimini's *Pūrva Mīmāṃsā-Sūtra* (Adhyāyas 1–7, GRETIL)
+5. **Nyaya Darshan** — Maharṣi Gautama's *Nyāya-Sūtra* (5 Adhyāyas, GRETIL)
+6. **Sankhya Darshan** — Īśvarakṛṣṇa's *Sāṅkhya-Kārikā* (72 Kārikās, GRETIL)
+7. **Vedant Darshan** — Bādarāyaṇa Vyāsa's *Brahma-Sūtra* (4 Adhyāyas, GRETIL)
+8. **Vaisheshika Darshan** — Maharṣi Kaṇāda's *Vaiśeṣika-Sūtra* (7 Adhyāyas, GRETIL)
